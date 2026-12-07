@@ -1,6 +1,6 @@
 # NLP 学习项目 — 辅导上下文
 
-> 教学方法与学习者画像见全局 `tutoring` skill（2026-11-26 起以 skill 为准）。本文件只记这门课的状态。
+> 教学方法见全局 `tutoring` skill，学习者画像见 `~/.claude/learner-profile.md`。本文件只记这门课的状态。
 > 「继续学习」时：先 `git status -sb`（落后就 `git pull --ff-only`），再 Read 本文件 + `PROGRESS.md`。
 
 ## 课程信息

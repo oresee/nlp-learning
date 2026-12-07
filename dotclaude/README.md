@@ -6,11 +6,13 @@
 |---|---|---|
 | `CLAUDE.md` | `~/.claude/CLAUDE.md` | 全局排版规则（数学公式写法），对你**所有项目**生效 |
 | `skills/math-rendering/SKILL.md` | `~/.claude/skills/math-rendering/SKILL.md` | 换客户端后重新探测公式渲染的方法 |
+| `skills/tutoring/`（`SKILL.md` + `references/`） | `~/.claude/skills/tutoring/` | **辅导方法 + 学习者画像 + 档案协议**（2026-11-26 建，12-07 备份）。**本项目 `CLAUDE.md` 依赖它** —— 台式机没装的话，辅导规则就丢了 |
 
-**本项目内不装也没关系** —— 项目自己的 `CLAUDE.md` 规则 11 已经包含同样的排版规则。
-装了只是让你在**别的项目**里也享受同样的排版。
+⚠️ **`tutoring` skill 必须装**：2026-12-07 起本项目 `CLAUDE.md` 不再自带辅导规则，全部指向它。
+排版规则（`CLAUDE.md`）和 `math-rendering` 也建议装，别的项目同样受益。
 
 **在新机器上安装：** 开 Claude Code 说「把 dotclaude 装到全局」即可。
 Claude 会先检查那台机器上有没有已存在的 `~/.claude/CLAUDE.md`，**有的话合并而不是覆盖**。
 
-2026-09-18 在笔记本上建立。**改了全局文件后记得同步回这里**，否则两台机器会不一致。
+2026-09-18 在笔记本上建立，12-07 加入 `tutoring`。**改了全局文件后记得同步回这里**，否则两台机器会不一致。
+台式机上已有 `~/.claude/skills/tutoring/` 的话，先比较两边哪个新，别直接覆盖。
